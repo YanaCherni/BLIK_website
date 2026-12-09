@@ -8,8 +8,8 @@
 
 ## Ссылки
 
-**[Открыть опубликованный сайт]()**
-**[Дизайн-макет в Figma]()**
+**[Открыть опубликованный сайт](https://yanacherni.github.io/BLIK_website/)**
+**[Дизайн-макет в Figma](https://www.figma.com/design/dfNfxrb0IwVpoWHTqPlpfI/%D0%91%D0%9B%D0%98%D0%9A?node-id=98-73&t=MN7kE3fcbR0oVAA5-1)**
 
 ## Страницы проекта
 
