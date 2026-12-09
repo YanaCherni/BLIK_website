@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>БЛИК — Корзина</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;1,400&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="korzina.css">
+</head>
+<body class="cart-body d-flex flex-column min-vh-100">
+
+  <main class="cart-main flex-grow-1 pb-5">
+
+    <header class="cart-header pt-4 pb-0">
+      <nav class="navbar navbar-expand-lg navbar-dark py-0">
+        <div class="container cart-container">
+          <a class="navbar-brand brand-title d-lg-none" href="index.html">БЛИК</a>
+
+          <button
+            class="navbar-toggler border-white rounded-0"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Открыть меню">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <div class="row w-100 align-items-center g-3 pt-3 pt-lg-0">
+              <ul class="navbar-nav col-12 col-lg-4 flex-column flex-lg-row gap-3 gap-lg-4">
+                <li class="nav-item">
+                  <a class="nav-link nav-link-blik p-0" href="Catalog.html">КАТАЛОГ</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link nav-link-blik p-0" href="index.html#about">О БЛИКЕ</a>
+                </li>
+              </ul>
+
+              <p class="col-lg-4 text-center d-none d-lg-block mb-0">
+                <a class="brand-title" href="index.html">БЛИК</a>
+              </p>
+
+              <ul class="navbar-nav col-12 col-lg-4 flex-column flex-lg-row justify-content-lg-end gap-3 gap-lg-4">
+                <li class="nav-item">
+                  <a class="nav-link nav-link-blik p-0" href="favorites.html">ИЗБРАННЫЕ</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link nav-link-blik p-0" aria-current="page" href="korzina.html">КОРЗИНА</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <div class="container cart-container text-center cart-title-section">
+      <h1 class="page-title mb-0">КОРЗИНА</h1>
+    </div>
+
+    <div class="container cart-container pb-5">
+      <div class="row g-4 align-items-start">
+
+        <div class="col-12 col-xl-8">
+          <ul class="cart-cards-list list-unstyled d-flex flex-column m-0 p-0">
+
+            <li class="m-0 p-0">
+              <article class="cart-card cart-card--main d-flex align-items-center px-3 px-md-4 py-3">
+                <div class="row g-3 align-items-center w-100 mx-0">
+                  <figure class="col-3 col-sm-2 mb-0 px-0">
+                    <span class="cart-thumb d-flex align-items-center justify-content-center">
+                      <img src="images/корзина_1.png" alt="Серьги 345.И" class="img-fluid cart-img">
+                    </span>
+                  </figure>
+
+                  <div class="col-9 col-sm-4">
+                    <h2 class="cart-item-title text-uppercase mb-2">СЕРЬГИ 345.И</h2>
+                    <p class="cart-item-size mb-0">размер: S</p>
+                  </div>
+
+                  <div class="col-10 col-sm-5 d-flex align-items-center justify-content-start justify-content-sm-end cart-price-group">
+                    <span class="cart-qty-group d-inline-flex align-items-center gap-2">
+                      <button type="button" class="btn-qty" aria-label="Уменьшить количество">−</button>
+                      <span class="cart-qty">1</span>
+                      <button type="button" class="btn-qty" aria-label="Увеличить количество">+</button>
+                    </span>
+                    <p class="cart-price mb-0 text-nowrap">7 834₽</p>
+                  </div>
+
+                  <p class="col-2 col-sm-1 text-end mb-0 px-0">
+                    <button type="button" class="btn-close-card" aria-label="Удалить товар">✕</button>
+                  </p>
+                </div>
+              </article>
+            </li>
+
+            <li class="m-0 p-0">
+              <article class="cart-card d-flex align-items-center px-3 px-md-4 py-3">
+                <div class="row g-3 align-items-center w-100 mx-0">
+                  <figure class="col-3 col-sm-2 mb-0 px-0">
+                    <span class="cart-thumb d-flex align-items-center justify-content-center">
+                      <img src="images/корзина_2.png" alt="Кольцо 35.И" class="img-fluid cart-img">
+                    </span>
+                  </figure>
+
+                  <div class="col-9 col-sm-4">
+                    <h2 class="cart-item-title text-uppercase mb-2">КОЛЬЦО 35.И</h2>
+                    <p class="cart-item-size mb-0">размер: L</p>
+                  </div>
+
+                  <div class="col-10 col-sm-5 d-flex align-items-center justify-content-start justify-content-sm-end cart-price-group">
+                    <span class="cart-qty-group d-inline-flex align-items-center gap-2">
+                      <button type="button" class="btn-qty" aria-label="Уменьшить количество">−</button>
+                      <span class="cart-qty">1</span>
+                      <button type="button" class="btn-qty" aria-label="Увеличить количество">+</button>
+                    </span>
+                    <p class="cart-price mb-0 text-nowrap">24 959₽</p>
+                  </div>
+
+                  <p class="col-2 col-sm-1 text-end mb-0 px-0">
+                    <button type="button" class="btn-close-card" aria-label="Удалить товар">✕</button>
+                  </p>
+                </div>
+              </article>
+            </li>
+
+            <li class="m-0 p-0">
+              <article class="cart-card d-flex align-items-center px-3 px-md-4 py-3">
+                <div class="row g-3 align-items-center w-100 mx-0">
+                  <figure class="col-3 col-sm-2 mb-0 px-0">
+                    <span class="cart-thumb d-flex align-items-center justify-content-center">
+                      <img src="images/корзина_2.png" alt="Кольцо 35.И" class="img-fluid cart-img">
+                    </span>
+                  </figure>
+
+                  <div class="col-9 col-sm-4">
+                    <h2 class="cart-item-title text-uppercase mb-2">КОЛЬЦО 35.И</h2>
+                    <p class="cart-item-size mb-0">размер: L</p>
+                  </div>
+
+                  <div class="col-10 col-sm-5 d-flex align-items-center justify-content-start justify-content-sm-end cart-price-group">
+                    <span class="cart-qty-group d-inline-flex align-items-center gap-2">
+                      <button type="button" class="btn-qty" aria-label="Уменьшить количество">−</button>
+                      <span class="cart-qty">1</span>
+                      <button type="button" class="btn-qty" aria-label="Увеличить количество">+</button>
+                    </span>
+                    <p class="cart-price mb-0 text-nowrap">24 959₽</p>
+                  </div>
+
+                  <p class="col-2 col-sm-1 text-end mb-0 px-0">
+                    <button type="button" class="btn-close-card" aria-label="Удалить товар">✕</button>
+                  </p>
+                </div>
+              </article>
+            </li>
+
+          </ul>
+        </div>
+
+        <aside class="col-12 col-xl-4" aria-label="Оформление заказа">
+          <article class="order-box">
+            <h2 class="order-title mb-2">Оформляй свой заказ!</h2>
+            <p class="order-subtitle mb-4">
+              Заполняй данные и переходи<br>
+              к выбору пункта выдачи
+            </p>
+
+            <form>
+              <fieldset class="d-flex flex-column gap-3 border-0 p-0 m-0">
+                <p class="order-field mb-0">
+                  <label for="orderCountry" class="visually-hidden">Страна</label>
+                  <input type="text" id="orderCountry" class="form-control order-input" placeholder="СТРАНА" required>
+                </p>
+
+                <p class="order-field mb-0">
+                  <label for="orderEmail" class="visually-hidden">Почта</label>
+                  <input type="email" id="orderEmail" class="form-control order-input" placeholder="ПОЧТА" required>
+                </p>
+
+                <p class="order-field mb-0">
+                  <label for="orderName" class="visually-hidden">ФИО</label>
+                  <input type="text" id="orderName" class="form-control order-input" placeholder="ФИО" required>
+                </p>
+
+                <p class="order-field mb-0">
+                  <label for="orderPhone" class="visually-hidden">Телефон</label>
+                  <input type="tel" id="orderPhone" class="form-control order-input" placeholder="ТЕЛЕФОН" required>
+                </p>
+
+                <p class="pt-2 mb-0">
+                  <button type="button" class="btn btn-blik-white">
+                    ВЫБРАТЬ ПУНКТ ВЫДАЧИ
+                  </button>
+                </p>
+              </fieldset>
+            </form>
+          </article>
+        </aside>
+
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer-blik py-5">
+    <div class="container cart-container">
+      <div class="row g-4 align-items-start">
+
+        <div class="col-12 col-md-4">
+          <a href="index.html" class="brand-title d-inline-block mb-3">БЛИК</a>
+          <p class="footer-muted mb-2">«Юридическая информация»</p>
+          <p class="footer-muted mb-0">
+            © Все права защищены<br>
+            Политика конфиденциальности
+          </p>
+        </div>
+
+        <nav class="col-12 col-md-4 d-flex flex-column align-items-start align-items-md-center gap-2">
+          <a href="Catalog.html" class="footer-link">КАТАЛОГ</a>
+          <a href="index.html#about" class="footer-link">О БЛИКЕ</a>
+          <a href="korzina.html" class="footer-link">КОРЗИНА</a>
+          <a href="favorites.html" class="footer-link">ИЗБРАННЫЕ</a>
+        </nav>
+
+        <address class="col-12 col-md-4 mb-0 text-start text-md-end">
+          <a href="tel:+79009990000" class="footer-phone d-block mb-1">8 (900) 999-00-00</a>
+          <p class="footer-muted mb-3">Менеджер Анна</p>
+          <a href="mailto:mail@mail.ru" class="footer-email d-block mb-1">mail@mail.ru</a>
+          <p class="footer-muted mb-0">«Юридический адрес»</p>
+        </address>
+
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

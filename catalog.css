@@ -1,0 +1,212 @@
+html, body {
+  overflow-x: visible;
+}
+
+.catalog-main {
+  background-image: url('images/каталог_фон.png');
+  background-size: max(100%, 1920px) 100%;
+  background-position: top center;
+  background-repeat: no-repeat;
+  padding-bottom: 104px;
+}
+
+.catalog-container,
+.catalog-top-header {
+  width: min(100%, 1400px);
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+.catalog-top-header {
+  margin-bottom: 32px;
+  display: grid;
+  justify-items: center;
+}
+
+.catalog-page-title {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 99%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #FFFFFF;
+}
+
+.catalog-banner-section {
+  margin-bottom: 40px;
+}
+
+.catalog-banner {
+  display: grid;
+  justify-items: center;
+}
+
+.catalog-toolbar {
+  width: min(calc(100% - max(20px, calc(50% - 562px)) - 20px), 666px);
+  margin-left: max(20px, calc(50% - 562px));
+  margin-bottom: 40px;
+  display: grid;
+  grid-template-columns: 210px minmax(0, 440px);
+  align-items: center;
+  gap: 16px;
+}
+
+.btn-filter {
+  border-color: #000000;
+}
+
+.btn-filter .btn-text {
+  color: #000000;
+}
+
+button.btn.btn-filter:hover,
+.btn-filter:hover {
+  background-color: rgba(0, 0, 0, 0.12) !important;
+}
+
+button.btn.btn-filter:active,
+.btn-filter:active {
+  background-color: rgba(0, 0, 0, 0.25) !important;
+}
+
+.search-form {
+  width: 100%;
+  min-width: 0;
+}
+
+.search-input {
+  width: 100%;
+  padding-bottom: 6px;
+  background: none;
+  border: none;
+  border-bottom: 1px solid #000000;
+  border-radius: 0;
+  appearance: none;
+  outline: none;
+  color: #000000;
+  font: 16px 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  text-transform: uppercase;
+}
+
+.search-input::placeholder {
+  color: #000000;
+  opacity: 1;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 24px;
+}
+
+.catalog-grid .card {
+  width: 100%;
+  height: auto;
+  min-height: 505px;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  justify-items: center;
+  row-gap: 10px;
+}
+
+.catalog-grid .card-image-box {
+  height: auto;
+  aspect-ratio: 279 / 356;
+  display: grid;
+  place-items: center;
+  margin-bottom: 14px;
+}
+
+.catalog-grid .card-title {
+  font-size: 16px;
+  line-height: 90%;
+  text-align: center;
+  text-transform: none;
+  margin-bottom: 0;
+  align-self: end;
+  overflow-wrap: break-word;
+  max-width: 100%;
+}
+
+.catalog-grid .card-price {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  text-align: center;
+  color: #000000;
+  align-self: start;
+}
+
+.footer {
+  width: 100%;
+  min-height: 300px;
+  background: url('images/подвал_фон.png') top center / max(100%, 1920px) 100% no-repeat;
+  padding: 68px 20px;
+  color: #FFFFFF;
+}
+
+.footer-inner {
+  width: min(100%, 1360px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 40px 32px;
+  align-items: start;
+}
+
+.footer-left,
+.footer-nav,
+.footer-contacts {
+  display: grid;
+  padding-right: 0;
+}
+
+.footer-left {
+  justify-self: start;
+  justify-items: start;
+  gap: 20px;
+}
+
+.footer-brand {
+  margin: 0;
+  font: 700 24px 'Manrope', sans-serif;
+  color: #FFFFFF;
+  text-transform: uppercase;
+}
+
+.footer-muted {
+  font: 400 14px/130% 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.footer-nav {
+  justify-self: center;
+  justify-items: center;
+  gap: 22px;
+}
+
+.footer-link {
+  font: 400 16px 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: #FFFFFF;
+  text-transform: uppercase;
+}
+
+.footer-contacts {
+  width: min(100%, 360px);
+  justify-self: end;
+  justify-items: start;
+  gap: 16px;
+  font-style: normal;
+}
+
+.footer-phone {
+  font: 400 clamp(24px, 3vw, 42px)/100% 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: #FFFFFF;
+  white-space: nowrap;
+}
+
+.footer-email {
+  font: 400 clamp(18px, 2vw, 24px)/100% 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: #FFFFFF;
+}

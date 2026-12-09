@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>БЛИК — Каталог</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;1,400&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="catalog.css">
+</head>
+<body class="page-wrapper">
+
+  <main class="main-container catalog-main">
+
+    <header class="header">
+      <nav class="nav-left">
+        <a href="Catalog.html" class="nav-item">КАТАЛОГ</a>
+        <a href="about.html" class="nav-item">О БЛИКЕ</a>
+      </nav>
+
+      <a href="index.html" class="brand-title">БЛИК</a>
+
+      <nav class="nav-right">
+        <a href="favorites.html" class="nav-item">ИЗБРАННЫЕ</a>
+        <a href="korzina.html" class="nav-item">КОРЗИНА</a>
+      </nav>
+    </header>
+
+    <header class="catalog-top-header">
+      <h1 class="catalog-page-title">КАТАЛОГ</h1>
+    </header>
+
+    <div class="catalog-container catalog-banner-section">
+      <figure class="catalog-banner">
+        <img src="images/Новинки.png" alt="Блик — Ты лучше чем ты думаешь" class="novelties-img">
+      </figure>
+    </div>
+
+    <section class="catalog-toolbar" aria-label="Фильтры и поиск по каталогу">
+      <button type="button" class="btn btn-filter" id="open-filters-btn">
+        <span class="btn-text">ФИЛЬТРЫ</span>
+      </button>
+
+      <form class="search-form" role="search">
+        <input
+          type="search"
+          class="search-input"
+          placeholder="поиск"
+          aria-label="Поиск по каталогу"
+        >
+      </form>
+    </section>
+
+    <div class="catalog-container catalog-products">
+      <div class="catalog-grid">
+
+        <article class="card" data-price="23000" data-discount="false" data-category="Кольца" data-size="17" data-color="Серебро" data-material="Серебро 925">
+          <figure class="card-image-box">
+            <img src="images/каталог_1.png" alt="Крас-м" class="card-img">
+          </figure>
+          <h2 class="card-title">Крас-м</h2>
+          <p class="card-price">23 000₽</p>
+        </article>
+
+        <article class="card" data-price="7999" data-discount="true" data-category="Кольца" data-size="18" data-color="Сталь" data-material="Нержавеющая сталь">
+          <figure class="card-image-box">
+            <img src="images/каталог_2.png" alt="K-324" class="card-img">
+          </figure>
+          <h2 class="card-title">K-324</h2>
+          <p class="card-price">7999₽</p>
+        </article>
+
+        <article class="card" data-price="3009" data-discount="true" data-category="Подвески" data-size="Универсальный" data-color="Серебро" data-material="Серебро 925">
+          <figure class="card-image-box">
+            <img src="images/каталог_3.png" alt="Сокол" class="card-img">
+          </figure>
+          <h2 class="card-title">Сокол</h2>
+          <p class="card-price">3009₽</p>
+        </article>
+
+        <article class="card" data-price="999" data-discount="true" data-category="Кольца" data-size="16" data-color="Чернёный металл" data-material="Нержавеющая сталь">
+          <figure class="card-image-box">
+            <img src="images/каталог_4.png" alt="Широн" class="card-img">
+          </figure>
+          <h2 class="card-title">Широн</h2>
+          <p class="card-price">999₽</p>
+        </article>
+
+        <article class="card" data-price="1000" data-discount="false" data-category="Кольца" data-size="17" data-color="Серебро" data-material="Латунь">
+          <figure class="card-image-box">
+            <img src="images/каталог_5.png" alt="Розалиа" class="card-img">
+          </figure>
+          <h2 class="card-title">Розалиа</h2>
+          <p class="card-price">1000₽</p>
+        </article>
+
+        <article class="card" data-price="2779" data-discount="false" data-category="Колье" data-size="Универсальный" data-color="Серебро" data-material="Нержавеющая сталь">
+          <figure class="card-image-box">
+            <img src="images/каталог_6.png" alt="Колье 02" class="card-img">
+          </figure>
+          <h2 class="card-title">Колье 02</h2>
+          <p class="card-price">2779₽</p>
+        </article>
+
+        <article class="card" data-price="1546" data-discount="false" data-category="Браслеты" data-size="Универсальный" data-color="Серебро" data-material="Нержавеющая сталь">
+          <figure class="card-image-box">
+            <img src="images/каталог_7.png" alt="№235" class="card-img">
+          </figure>
+          <h2 class="card-title">№235</h2>
+          <p class="card-price">1546₽</p>
+        </article>
+
+        <article class="card" data-price="1026" data-discount="true" data-category="Серьги" data-size="Универсальный" data-color="Серебро" data-material="Серебро 925">
+          <figure class="card-image-box">
+            <img src="images/каталог_8.png" alt="Петли" class="card-img">
+          </figure>
+          <h2 class="card-title">Петли</h2>
+          <p class="card-price">1026₽</p>
+        </article>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ПОДВАЛ САЙТА -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <a href="index.html" class="brand-title footer-brand">БЛИК</a>
+        <p class="footer-muted footer-legal">«Юридическая информация»</p>
+        <p class="footer-muted">
+          © Все права защищены<br>
+          Политика конфиденциальности
+        </p>
+      </div>
+
+      <nav class="footer-nav">
+        <a href="Catalog.html" class="footer-link">КАТАЛОГ</a>
+        <a href="about.html" class="footer-link">О БЛИКЕ</a>
+        <a href="korzina.html" class="footer-link">КОРЗИНА</a>
+        <a href="favorites.html" class="footer-link">ИЗБРАННЫЕ</a>
+      </nav>
+
+      <address class="footer-contacts">
+        <a href="tel:+79009990000" class="footer-phone">8 (900) 999-00-00</a>
+        <p class="footer-muted footer-manager">Менеджер Анна</p>
+        <a href="mailto:mail@mail.ru" class="footer-email">mail@mail.ru</a>
+        <p class="footer-muted">«Юридический адрес»</p>
+      </address>
+    </div>
+  </footer>
+
+  <script src="catalog.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+body.cart-body {
+  background: #000;
+  color: #fff;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.cart-container {
+  max-width: 1400px;
+}
+
+.cart-main {
+  background: url('images/корзина_фон.png') top center / cover no-repeat;
+}
+
+.brand-title,
+.nav-link-blik {
+  font-family: 'Manrope', sans-serif;
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: opacity 0.2s ease;
+}
+
+.brand-title { font-weight: 700; font-size: 24px; }
+.nav-link-blik { font-weight: 600; font-size: 16px; }
+
+.brand-title:hover,
+.nav-link-blik:hover {
+  color: #fff;
+  opacity: 0.46;
+}
+
+.brand-title:active,
+.nav-link-blik:active {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1.5px;
+}
+
+.cart-title-section {
+  margin: 40px auto 32px auto;
+  text-align: center;
+}
+
+.page-title {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.cart-card {
+  max-width: 899px;
+  min-height: 168px;
+  background: rgba(239, 239, 239, 0.5);
+  color: #000;
+  transition: background-color 0.2s ease;
+}
+
+.cart-card--main,
+.cart-card:hover {
+  background: rgba(239, 239, 239, 0.8);
+}
+
+.cart-list:hover .cart-card--main:not(:hover) {
+  background: rgba(239, 239, 239, 0.5);
+}
+
+.cart-img {
+  max-height: 132px;
+  object-fit: contain;
+}
+
+.cart-item-title,
+.cart-item-size,
+.cart-price,
+.cart-qty {
+  font-family: 'Manrope', sans-serif;
+  color: #000;
+  transition: font-size 0.2s ease;
+}
+
+.cart-item-title { font-weight: 700; font-size: 24px; line-height: 98%; }
+.cart-item-size  { font-weight: 500; font-size: 16px; line-height: 110%; }
+.cart-price      { font-weight: 700; font-size: 32px; line-height: 100%; }
+
+.cart-card--main .cart-item-title,
+.cart-card:hover .cart-item-title { font-size: 29px; }
+
+.cart-card--main .cart-item-size,
+.cart-card:hover .cart-item-size  { font-size: 20px; }
+
+.cart-card--main .cart-price,
+.cart-card:hover .cart-price      { font-size: 48px; }
+
+.cart-list:hover .cart-card--main:not(:hover) .cart-item-title { font-size: 24px; }
+.cart-list:hover .cart-card--main:not(:hover) .cart-item-size  { font-size: 16px; }
+.cart-list:hover .cart-card--main:not(:hover) .cart-price      { font-size: 32px; }
+
+.cart-price-group { gap: 32px; }
+.cart-qty { font-weight: 600; font-size: 20px; line-height: 1; }
+
+.btn-qty {
+  background: none;
+  border: none;
+  padding: 4px 6px;
+  font-size: 20px;
+  line-height: 1;
+  color: #000;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.btn-qty:hover { opacity: 0.5; }
+
+.btn-close-card {
+  width: 40px;
+  height: 40px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  line-height: 1;
+  color: #000;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-close-card:hover  { background: #999; }
+.btn-close-card:active { background: #fff; }
+
+.order-box {
+  max-width: 440px;
+}
+
+.order-title {
+  font: 700 28px/110% 'Manrope', sans-serif;
+  color: #fff;
+}
+
+.order-subtitle {
+  font: 300 16px/98% 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: #fff;
+}
+
+.order-field {
+  max-width: 440px;
+  min-height: 48px;
+  padding: 14px 10px;
+  background: rgba(239, 239, 239, 0.4);
+}
+
+.order-input {
+  width: 100%;
+  padding-bottom: 5px;
+  background: none;
+  border: none;
+  border-bottom: 1px solid #000;
+  outline: none;
+  font-size: 16px;
+  line-height: 1;
+  color: #000;
+}
+
+.order-input::placeholder {
+  color: #000;
+  text-transform: uppercase;
+  opacity: 1;
+}
+
+.btn-blik-white {
+  width: 100%;
+  max-width: 440px;
+  height: 58px;
+  background: #fff;
+  border: 2px solid #fff;
+  color: #000;
+  font-size: 16px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.btn-blik-white:hover  { opacity: 0.8; }
+.btn-blik-white:active { opacity: 0.6; }
+
+.footer-blik {
+  background: url('images/подвал_фон.png') top center / cover no-repeat;
+}
+
+.footer-muted {
+  font-size: 14px;
+  line-height: 130%;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.footer-link,
+.footer-phone,
+.footer-email {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-link  { font-size: 16px; text-transform: uppercase; }
+.footer-phone { font-size: clamp(22px, 2.6vw, 36px); }
+.footer-email { font-size: clamp(18px, 1.8vw, 24px); }
+
+.footer-link:hover { opacity: 0.46; }
