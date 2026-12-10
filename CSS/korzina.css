@@ -183,7 +183,7 @@ body.cart-body {
 .btn-blik-white:active { opacity: 0.6; }
 
 .footer-blik {
-  background: url('images/подвал_фон.png') top center / cover no-repeat;
+  background: url('../images/подвал_фон.png') top center / cover no-repeat;
 }
 
 .footer-muted {
