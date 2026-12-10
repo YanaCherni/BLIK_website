@@ -9,7 +9,7 @@ body.cart-body {
 }
 
 .cart-main {
-  background: url('images/корзина_фон.png') top center / cover no-repeat;
+  background: url('../images/корзина_фон.png') top center / cover no-repeat;
 }
 
 .brand-title,
