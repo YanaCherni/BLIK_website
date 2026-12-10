@@ -322,8 +322,13 @@ body {
   margin-bottom: 32px;
 }
 
+.looks-title {
+  margin: 0 0 20px calc(50% - 562px);
+}
+
 .looks-subtitle {
   margin: 0 0 60px calc(50% - 562px);
+  color: #FFFFFF;
 }
 
 .looks-gallery {
