@@ -141,7 +141,7 @@ button.btn.btn-filter:active,
 .footer {
   width: 100%;
   min-height: 300px;
-  background: url('images/подвал_фон.png') top center / max(100%, 1920px) 100% no-repeat;
+  background: url('../images/подвал_фон.png') top center / max(100%, 1920px) 100% no-repeat;
   padding: 68px 20px;
   color: #FFFFFF;
 }
